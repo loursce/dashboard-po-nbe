@@ -1,9 +1,9 @@
 name: Update dashboard data
 
 on:
-  schedule:
-    # Runs every day at 08:07 UTC
-    - cron: '7 8 * * *'
+  # Daily schedule disabled. To re-enable, uncomment the two lines below.
+  # schedule:
+  #   - cron: '7 8 * * *'   # every day at 08:07 UTC
   workflow_dispatch:   # allows manual trigger from GitHub UI
 
 jobs:
